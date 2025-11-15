@@ -1,0 +1,132 @@
+2025-04-13 20:28:02 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:28:02 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":null},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":null},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":null},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":null},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":null},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":null},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":null},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":null},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":null},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":null},{"name":"1 1","role":"x","salary":null,"date_of_birth":null},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":null},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":null},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":null},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":null},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":null},{"name":"fr ff","role":"df","salary":null,"date_of_birth":null},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":null},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":null},{"name":"carl david","role":"cm","salary":null,"date_of_birth":null},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":null}]
+2025-04-13 20:28:20 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:28:20 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":null},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":null},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":null},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":null},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":null},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":null},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":null},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":null},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":null},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":null},{"name":"1 1","role":"x","salary":null,"date_of_birth":null},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":null},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":null},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":null},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":null},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":null},{"name":"fr ff","role":"df","salary":null,"date_of_birth":null},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":null},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":null},{"name":"carl david","role":"cm","salary":null,"date_of_birth":null},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":null}]
+2025-04-13 20:28:49 Request: POST POST: Array
+(
+    [first_name] => Mohammed 
+    [last_name] => ahmed
+    [email] => md@gmail.com
+    [contact_number] => 12324235246
+    [address] => dhaka
+    [date_of_birth] => 1998-07-17
+    [salary] => 100000
+    [role] => striker
+)
+
+2025-04-13 20:28:59 Request: POST POST: Array
+(
+    [first_name] => Mohammed 
+    [last_name] => ahmed
+    [email] => md@gmail.com
+    [contact_number] => 12324235246
+    [address] => dhaka
+    [date_of_birth] => 1998-07-17
+    [salary] => 100000
+    [role] => striker
+)
+
+2025-04-13 20:31:08 Request: POST POST: Array
+(
+    [first_name] => Mohammed 
+    [last_name] => ahmed
+    [email] => md@gmail.com
+    [contact_number] => 12324235246
+    [address] => dhaka
+    [date_of_birth] => 1998-07-17
+    [salary] => 100000
+    [role] => striker
+)
+
+2025-04-13 20:34:00 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:34:00 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"}]
+2025-04-13 20:34:38 Request: POST POST: Array
+(
+    [first_name] => Mohammed 
+    [last_name] => ahmed
+    [email] => md@gmail.com
+    [contact_number] => 13436267355
+    [address] => dhaka
+    [date_of_birth] => 1997-06-14
+    [salary] => 100000
+    [role] => Forward
+)
+
+2025-04-13 20:41:14 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:41:14 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"}]
+2025-04-13 20:41:52 Request: POST POST: Array
+(
+    [first_name] => Mohammed 
+    [last_name] => ahmed
+    [email] => md3@gmail.com
+    [contact_number] => 124142435555
+    [address] => Spain
+    [date_of_birth] => 1999-10-12
+    [salary] => 100000
+    [role] => Goalkeeper
+    [add_player] => 1
+)
+
+2025-04-13 20:41:52 Inputs: {"first_name":"Mohammed","last_name":"ahmed","email":"md3@gmail.com","contact_number":"124142435555","address":"Spain","date_of_birth":"1999-10-12","salary":100000,"role":"Goalkeeper"}
+2025-04-13 20:41:52 Person inserted: person_id=38
+2025-04-13 20:41:52 Player inserted
+2025-04-13 20:41:52 Success: {"success":true,"message":"Player added successfully"}
+2025-04-13 20:42:00 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:42:00 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed ahmed","role":"Goalkeeper","salary":"100000.00","date_of_birth":"1999-10-12"}]
+2025-04-13 20:45:18 Request: POST POST: Array
+(
+    [first_name] => mbappe
+    [last_name] => kylian
+    [email] => KM20@gmail.com
+    [contact_number] => 0182882738373
+    [address] => Spain 
+    [date_of_birth] => 1998-12-23
+    [salary] => 200000
+    [role] => Forward
+    [add_player] => 1
+)
+
+2025-04-13 20:45:18 Inputs: {"first_name":"mbappe","last_name":"kylian","email":"KM20@gmail.com","contact_number":"0182882738373","address":"Spain","date_of_birth":"1998-12-23","salary":200000,"role":"Forward"}
+2025-04-13 20:45:18 Person inserted: person_id=39
+2025-04-13 20:45:18 Player inserted
+2025-04-13 20:45:18 Success: {"success":true,"message":"Player added successfully"}
+2025-04-13 20:45:24 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:45:24 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed ahmed","role":"Goalkeeper","salary":"100000.00","date_of_birth":"1999-10-12"},{"name":"mbappe kylian","role":"Forward","salary":"200000.00","date_of_birth":"1998-12-23"}]
+2025-04-13 20:45:31 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:45:31 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed ahmed","role":"Goalkeeper","salary":"100000.00","date_of_birth":"1999-10-12"},{"name":"mbappe kylian","role":"Forward","salary":"200000.00","date_of_birth":"1998-12-23"}]
+2025-04-13 20:47:18 Request: GET POST: Array
+(
+)
+
+2025-04-13 20:47:18 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed ahmed","role":"Goalkeeper","salary":"100000.00","date_of_birth":"1999-10-12"},{"name":"mbappe kylian","role":"Forward","salary":"200000.00","date_of_birth":"1998-12-23"}]
+2025-04-13 21:31:59 Request: GET POST: Array
+(
+)
+
+2025-04-13 21:31:59 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed ahmed","role":"Goalkeeper","salary":"100000.00","date_of_birth":"1999-10-12"},{"name":"mbappe kylian","role":"Forward","salary":"200000.00","date_of_birth":"1998-12-23"}]
+2025-04-13 21:34:21 Request: GET POST: Array
+(
+)
+
+2025-04-13 21:34:21 Players fetched: [{"name":"Lionel Messi","role":"Forward","salary":"75000000.00","date_of_birth":"2000-01-01"},{"name":"Robert Lewandowski","role":"Striker","salary":"30000000.00","date_of_birth":"2000-01-01"},{"name":"Pedri Gonzalez","role":"Midfielder","salary":"10000000.00","date_of_birth":"2000-01-01"},{"name":"Frenkie de Jong","role":"Midfielder","salary":"15000000.00","date_of_birth":"2000-01-01"},{"name":"Marc-Andre ter Stegen","role":"Goalkeeper","salary":"12000000.00","date_of_birth":"2000-01-01"},{"name":"messi andres","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"pao  cubarsi","role":"Central-Midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"xxx xxx","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"xx xx","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Ronaldo Cristiano","role":"Forward","salary":null,"date_of_birth":"2000-01-01"},{"name":"1 1","role":"x","salary":null,"date_of_birth":"2000-01-01"},{"name":"ragen D","role":"Goalkeeper","salary":null,"date_of_birth":"2000-01-01"},{"name":"carlos sorous","role":"defender","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed  Salah","role":"Winger","salary":null,"date_of_birth":"2000-01-01"},{"name":"hamza chy","role":"Defensive Mid","salary":null,"date_of_birth":"2000-01-01"},{"name":"pedrinho gonzalez","role":"midfielder","salary":null,"date_of_birth":"2000-01-01"},{"name":"fr ff","role":"df","salary":null,"date_of_birth":"2000-01-01"},{"name":"1234 -5678","role":"striker","salary":null,"date_of_birth":"2000-01-01"},{"name":"tashfiq mahmud niloy","role":"dm","salary":null,"date_of_birth":"2000-01-01"},{"name":"carl david","role":"cm","salary":null,"date_of_birth":"2000-01-01"},{"name":"mad ddd","role":"starter","salary":null,"date_of_birth":"2000-01-01"},{"name":"Mohammed ahmed","role":"Goalkeeper","salary":"100000.00","date_of_birth":"1999-10-12"},{"name":"mbappe kylian","role":"Forward","salary":"200000.00","date_of_birth":"1998-12-23"}]

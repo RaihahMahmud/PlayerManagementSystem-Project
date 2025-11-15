@@ -1,0 +1,99 @@
+
+CREATE DATABASE playermanagementsystem;
+USE playermanagementsystem;
+
+Person Table
+CREATE TABLE person (
+    person_id INT PRIMARY KEY AUTO_INCREMENT,
+    first_name VARCHAR(50) NOT NULL,
+    mid_name VARCHAR(50),
+    last_name VARCHAR(50) NOT NULL,
+    contact_number VARCHAR(15),
+    email VARCHAR(100) UNIQUE,
+    address VARCHAR(255),
+    city VARCHAR(50),
+    state VARCHAR(50),
+    street VARCHAR(100)
+);
+
+person-Contact Number Table (for multiple contact numbers if needed)
+CREATE TABLE person_Contact_Number (
+    person_id INT,
+    contact_number VARCHAR(15),
+    PRIMARY KEY (person_id, contact_number),
+    FOREIGN KEY (person_id) REFERENCES person(person_id) ON DELETE CASCADE
+);
+
+Admin Table
+CREATE TABLE admin (
+    admin_id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    person_id INT,
+    FOREIGN KEY (person_id) REFERENCES person(person_id) ON DELETE SET NULL
+);
+
+Player Table 
+CREATE TABLE player (
+    player_id INT PRIMARY KEY AUTO_INCREMENT,
+    player_age INT NOT NULL,
+    person_id INT,
+    role VARCHAR(50),
+    salary DECIMAL(12, 2), 
+    FOREIGN KEY (person_id) REFERENCES Person(person_id) ON DELETE CASCADE
+);
+
+##Match Table
+CREATE TABLE match_table (
+    match_id INT PRIMARY KEY AUTO_INCREMENT,
+    match_date DATE NOT NULL,
+    match_location VARCHAR(100),
+    match_status ENUM('Scheduled', 'Completed', 'Cancelled') DEFAULT 'Scheduled'
+);
+
+##Team Table
+CREATE TABLE team (
+    team_id INT PRIMARY KEY AUTO_INCREMENT,
+    team_name VARCHAR(50) NOT NULL,
+    match_id INT,
+    team_captain_id INT,
+    FOREIGN KEY (match_id) REFERENCES match_table(match_id) ON DELETE SET NULL,
+    FOREIGN KEY (team_captain_id) REFERENCES player(player_id) ON DELETE SET NULL
+);
+
+##score table
+CREATE TABLE score (
+    score_id INT AUTO_INCREMENT PRIMARY KEY,    
+    player_id INT NOT NULL,                 
+    match_id INT NOT NULL,                     
+    team_id INT NOT NULL,                      
+    opponent_name VARCHAR(255) NOT NULL,       
+    team_score INT NOT NULL,                  
+    opponent_score INT NOT NULL,             
+    FOREIGN KEY (player_id) REFERENCES player(player_id),  
+    FOREIGN KEY (match_id) REFERENCES match_table(match_id),    
+    FOREIGN KEY (team_id) REFERENCES team(team_id)          
+);
+
+##Payment Table 
+CREATE TABLE payment (
+    payment_id INT PRIMARY KEY AUTO_INCREMENT,
+    player_id INT,
+    payment_date DATE NOT NULL,
+    salary DECIMAL(10, 2) NOT NULL,
+    bonus DECIMAL(10, 2) DEFAULT 0.00,
+    FOREIGN KEY (player_id) REFERENCES player(player_id) ON DELETE CASCADE
+);
+
+##PlayerPerformance Table
+CREATE TABLE playerperformance (
+    player_id INT,
+    match_id INT,
+    goal_scored INT DEFAULT 0,
+    time_played INT, -- in minutes
+    assist INT DEFAULT 0,
+    shots_on_target INT DEFAULT 0,
+    PRIMARY KEY (player_id, match_id),
+    FOREIGN KEY (player_id) REFERENCES player(player_id) ON DELETE CASCADE,
+    FOREIGN KEY (match_id) REFERENCES match_table(match_id) ON DELETE CASCADE
+);

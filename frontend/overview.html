@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Overview - Player Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Montserrat:wght@500&family=Dancing+Script:wght@400&display=swap" rel="stylesheet">
+    <style>
+        .overview-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .overview-container h1 {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            text-align: center;
+        }
+        .data-section {
+            margin: 20px 0;
+        }
+        .data-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: #444;
+            border-bottom: 2px solid #28a745;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #28a745;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tr:hover {
+            background-color: #e0e0e0;
+        }
+        .main-nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .main-nav ul li {
+            margin: 0 15px;
+        }
+        .main-nav ul li a {
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            font-size: 16px;
+        }
+        .main-nav ul li a:hover {
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <div class="overview-container">
+        <header>
+            <h1>Data Overview</h1>
+        </header>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="dashboard.html">Back to Dashboard</a></li>
+                <li><a href="../backend/auth.php?logout=1">Logout</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="data-section" id="players-data">
+                <h2>player</h2>
+                <table id="players-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Contact</th>
+                            <th>Address</th>
+                            <th>Age</th>
+                            <th>Role</th>
+                            <th>Salary</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="data-section" id="teams-data">
+                <h2>Teams</h2>
+                <table id="teams-table">
+                    <thead>
+                        <tr>
+                            <th>Team Name</th>
+                            <th>Match ID</th>
+                            <th>Captain</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="data-section" id="matches-data">
+                <h2>Matches</h2>
+                <table id="matches-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="data-section" id="scores-data">
+                <h2>Scores</h2>
+                <table id="scores-table">
+                    <thead>
+                        <tr>
+                            <th>Match Date</th>
+                            <th>Team</th>
+                            <th>Opponent</th>
+                            <th>Score</th>
+                            <th>Location</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="data-section" id="payments-data">
+                <h2>Payments</h2>
+                <table id="payments-table">
+                    <thead>
+                        <tr>
+                            <th>Player</th>
+                            <th>Payment Date</th>
+                            <th>Salary</th>
+                            <th>Bonus</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="data-section" id="performance-data">
+                <h2>Performance</h2>
+                <table id="performance-table">
+                    <thead>
+                        <tr>
+                            <th>Player</th>
+                            <th>Match ID</th>
+                            <th>Goals</th>
+                            <th>Assists</th>
+                            <th>Time Played</th>
+                            <th>Shots on Target</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

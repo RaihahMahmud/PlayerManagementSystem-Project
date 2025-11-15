@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Player Management System</title>
+    <link rel="stylesheet" href="style.css"> <!-- Updated path -->
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Montserrat:wght@500&family=Dancing+Script:wght@400&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Admin Dashboard</h1>
+        </header>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#players" onclick="loadSection('players')">Manage Players</a></li>
+                <li><a href="#teams" onclick="loadSection('teams')">Manage Teams</a></li>
+                <li><a href="#matches" onclick="loadSection('matches')">Manage Matches</a></li>
+                <li><a href="#scores" onclick="loadSection('scores')">Manage Scores</a></li>
+                <li><a href="#payments" onclick="loadSection('payments')">Manage Payments</a></li>
+                <li><a href="#performance" onclick="loadSection('performance')">Performance Analysis</a></li>
+                <li><a href="overview.html">Data Overview</a></li>
+                <li><a href="../backend/auth.php?logout=1">Logout</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div id="content" class="welcome">
+     
+                <h2>Welcome Back!</h2>
+                <p class="quote">"Success is the sum of small efforts, repeated day in and day out." – Robert Collier</p>
+            </div>
+
+
+
+            <div id="players" class="section" style="display: none;">
+                <h2>Manage Players</h2>
+                <form action="../backend/player.php" method="POST" id="player-form">
+                    <input type="text" name="first_name" placeholder="First Name (e.g., Lionel)" required>
+                    <input type="text" name="last_name" placeholder="Last Name (e.g., Messi)" required>
+                    <input type="email" name="email" placeholder="Email (e.g., messi@example.com)" required>
+                    <input type="text" name="contact_number" placeholder="Contact Number (e.g., 1234567890)">
+                    <input type="text" name="address" placeholder="Address (e.g., Barcelona)" required>
+                    <input type="number" name="player_age" placeholder="Age (e.g., 37)" min="16" max="100" required>
+                    <input type="number" name="salary" placeholder="Salary (e.g., 100000)" step="1000" min="0" required>
+                    <input type="text" name="role" placeholder="Role (e.g., Forward)" required>
+                    <input type="hidden" name="add_player" value="1">
+                    <button type="submit">Add Player</button>
+                </form>
+                <div id="player-list"></div>
+            </div>
+
+
+
+
+            <!-- Teams Section -->
+            <div id="teams" class="section" style="display: none;">
+                <h2>Manage Teams</h2>
+                <form action="../backend/team.php" method="POST">
+                    <input type="text" name="team_name" placeholder="Team Name" required>
+                    <input type="number" name="match_id" placeholder="Match ID" required>
+                    <input type="number" name="team_captain_id" placeholder="Captain Player ID" required>
+                    <button type="submit" name="create">Create Team</button>
+                </form>
+                <div id="team-list"></div>
+            </div>
+
+
+
+<!-- Matches Section -->
+<div id="matches" class="section" style="display: none;">
+    <h2>Manage Matches</h2>
+    <form action="../backend/match.php" method="POST">
+        <input type="date" name="match_date" required>
+        <input type="text" name="match_location" placeholder="Location" required>
+        <select name="match_status">
+            <option value="Scheduled">Scheduled</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+        </select>
+        <button type="submit" name="schedule">Schedule Match</button>
+    </form>
+    <div id="match-list"></div>
+</div>
+
+
+
+<div id="scores" class="section" style="display: none;">
+    <h2>Manage Scores</h2>
+    <h3>Record Match Score</h3>
+    <form id="score-form" method="POST">
+        <input type="number" name="match_id" placeholder="Match ID" required>
+        <input type="number" name="team_id" placeholder="Team ID (e.g., Barcelona)" required>
+        <input type="text" name="opponent_name" placeholder="Opponent Name" required>
+        <input type="number" name="team_score" placeholder="Team Score" required>
+        <input type="number" name="opponent_score" placeholder="Opponent Score" required>
+        <input type="hidden" name="record_score" value="1"> <!-- Added -->
+        <button type="submit">Record Score</button>
+    </form>
+    <div id="score-list"></div>
+    <div id="score-confirmation" class="score-confirmation"></div>
+</div>
+
+
+
+            <!-- Payments Section -->
+            <div id="payments" class="section" style="display: none;">
+                <h2>Manage Payments</h2>
+                <form action="../backend/payment.php" method="POST">
+                    <input type="number" name="player_id" placeholder="Player ID" required>
+                    <input type="date" name="payment_date" required>
+                    <input type ="number" name="Salary" placeholder="Salary estimated" required>
+                    <input type="number" name="bonus" placeholder="Bonus Amount" step="0.01" required>
+                    <button type="submit" name="record">Record Payment</button>
+                    
+                </form>
+                <div id="payment-list"></div>
+            </div>
+
+            <!-- Performance Section -->
+            <div id="performance" class="section" style="display: none;">
+                <h2>Performance Analysis</h2>
+                <form action="../backend/performance.php" method="POST">
+                    <input type="number" name="player_id" placeholder="Player ID" required>
+                    <input type="number" name="match_id" placeholder="Match ID" required>
+                    <input type="number" name="goal_scored" placeholder="Goals Scored" required>
+                    <input type="number" name="time_played" placeholder="Time Played (minutes)" required>
+                    <input type="number" name="assist" placeholder="Assists" required>
+                    <input type="number" name="shots_on_target" placeholder="Shots on Target" required>
+                    <button type="submit" name="record">Record Performance</button>
+                </form>
+                <div id="performance-list"></div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script> <!-- Updated path -->
+</body>
+</html>
